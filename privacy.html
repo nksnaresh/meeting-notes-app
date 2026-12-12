@@ -18,7 +18,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Meeting Notes (Watch Meeting Notes) · Last updated: <!-- DATE -->October 22, 2026</p>
+<p class="muted">Meeting Notes (Watch Meeting Notes) · Last updated: <!-- DATE -->December 12, 2026</p>
 
 <p>Meeting Notes records meetings you start on your Apple Watch, iPhone or Mac, or audio files you import on your Mac, and turns them into a transcript, summary, key notes and action items. This policy explains what happens to that information. The short version: <strong>your meetings stay on your devices and in your own iCloud. We do not run a server that stores them, and we cannot see them.</strong></p>
 
@@ -32,6 +32,7 @@
 <ul>
   <li><strong>On-device (default, free).</strong> Transcription uses Apple's on-device speech recognition, and summaries and action items are written on your iPhone or Mac by Apple Intelligence (where available) or a built-in extractor. Audio and transcripts are not sent anywhere.</li>
   <li><strong>Speaker labels on your device (default, free).</strong> Who-spoke-when is worked out on the device. The first time, the app downloads the speaker-recognition model files (about 21 MB) from Hugging Face; that download sends no meeting data.</li>
+  <li><strong>Remembered voices (optional, off until you agree).</strong> If you turn on "Remember voices", naming a speaker saves a voice print for that person: a set of numbers measured on your device from that meeting's audio, which lets later meetings label the same person. Voice prints are stored on your devices and in your own iCloud, are used only on your devices to label speakers, and are never sent to us or to any AI provider. You can remove one voice or all of them in Settings &rsaquo; Voices, and turning the setting off stops any further use. A voice print can count as biometric information under some laws, so only remember a person's voice where you are allowed to and they have agreed.</li>
   <li><strong>Your own AI key (optional, free).</strong> If you add an OpenAI, Anthropic (Claude), Google (Gemini) or AssemblyAI API key, the meeting transcript — and, if you choose cloud speaker labels (AssemblyAI or OpenAI), the audio — is sent directly from your device to that provider under your own account and their terms. We never see it. Your key is stored in your iCloud Keychain and sent only to that provider.</li>
   <li><strong>Pro (optional subscription, when offered).</strong> If you subscribe and leave "Use Pro cloud processing" on, a meeting's audio may be sent over an encrypted connection to our processing service for speaker labels, and its transcript for notes. The service forwards audio to AssemblyAI (speaker labels) and transcripts to Anthropic (Claude, for notes), returns the result to your device and does not store either; we ask AssemblyAI to delete each transcript as soon as it has been returned to you. It identifies your subscription only by Apple's anonymous transaction ID, and keeps only the minutes you have used, to apply monthly limits.</li>
   <li><strong>Automatic stop.</strong> The app measures sound level on the device to stop recording after a period without speech. This happens locally; nothing is sent.</li>

@@ -22,6 +22,18 @@
 <h1>Meeting Notes Support</h1>
 <p class="muted">For Apple Watch, iPhone and Mac</p>
 
+<h2 id="videos">Video guides</h2>
+<p>Choose your device to see the steps with narration and captions.</p>
+<details class="card"><summary style="cursor:pointer">iPhone</summary>
+<video controls playsinline preload="metadata" aria-label="iPhone walkthrough" style="width:100%;max-height:70vh;background:#0b1426" src="iphone.mp4"></video>
+<a href="iphone.mp4" download>Download the iPhone guide</a></details>
+<details class="card"><summary style="cursor:pointer">Apple Watch</summary>
+<video controls playsinline preload="metadata" aria-label="Apple Watch walkthrough" style="width:100%;max-height:70vh;background:#0b1426" src="watch.mp4"></video>
+<a href="watch.mp4" download>Download the Apple Watch guide</a></details>
+<details class="card"><summary style="cursor:pointer">Mac</summary>
+<video controls playsinline preload="metadata" aria-label="Mac walkthrough" style="width:100%;max-height:70vh;background:#0b1426" src="mac.mp4"></video>
+<a href="mac.mp4" download>Download the Mac guide</a></details>
+
 <div class="card">
   <p><strong>Need help or found a problem?</strong> Open a support request and we'll reply there. Please don't include meeting content or API keys.</p>
   <p><a class="button" href="https://github.com/nksnaresh/meeting-notes-app/issues/new">Contact support</a></p>
@@ -32,8 +44,11 @@
 <p><strong>Recording stops by itself</strong> after 5 minutes without speech (change this in Settings), and the silence at the end is trimmed.</p>
 <p><strong>Watch recordings arrive on iPhone automatically.</strong> Keep the iPhone app installed. Recordings are checked byte for byte before the Watch deletes its copy, so nothing is lost if the transfer is interrupted.</p>
 
+<p><strong>A Watch recording hasn't arrived.</strong> On the Watch, tap the "waiting to sync" line to see what is holding it up: whether your iPhone is in reach, how much has been sent, and the last problem. Open Meeting Notes on the iPhone and keep it near the Watch. Send again restarts the transfer; the recording stays on the Watch until the iPhone confirms it.</p>
+
 <h2>Transcripts and notes</h2>
 <p>Transcripts, speaker labels and notes are made on your device. Notes are written by Apple Intelligence where it's available, otherwise by the built-in extractor. To use OpenAI, Claude, Gemini or AssemblyAI instead, add your own key in Settings › Your AI keys.</p>
+<p><strong>Remember who's who.</strong> Tap a speaker's name above the transcript and type who it is. The first time, the app asks whether to remember voices. If you agree, later meetings label that person for you, marked with a waveform until you confirm the name. Voices are measured on your device and kept on your devices and in your own iCloud; remove them any time in Settings › Voices. This works with on-device speaker labels.</p>
 <p>If transcription says the language isn't available, turn on that language for dictation (iPhone: Settings › General › Keyboard; Mac: System Settings › Keyboard) or pick another meeting language in the app's Settings.</p>
 
 <h2>Your meetings in iCloud</h2>
